@@ -85,5 +85,5 @@ npm run dev
 ---
 
 ## 📌 Repository Information
-- **Repository Name**: `itue301-exam-[roll-number]-[batch]`
-- **Report Document**: `[RollNo]_SetB_Report.pdf`
+- **Repository Name**: `itue301-exam-24CS082-[batch]`
+- **Report Document**: `24CS082_SetB_Report.pdf`
